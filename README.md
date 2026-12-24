@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This project is no longer maintained and no longer works.** Some of the services it uses,
+> including Stability AI's image generation and the `gpt-3.5-turbo` and `gpt-4` models, have been
+> retired. The code is kept for reference.
+
 https://github.com/roperi/Podcast2Wordpress/assets/9901508/95777c6b-7445-4fe5-850e-62543cb0ac2e
 
 
